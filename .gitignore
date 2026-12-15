@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.ruff_cache/
+demo/
+results/
+data/
+cache/
+J*/
+*.dat
+*.npy
+*.csv
+*.png
+*.json
+zpektr_local*
+
+# Include only the bundled example spectra
+!/examples/zpektr/observations/Jdemo/
+!/examples/zpektr/observations/Jdemo/Jdemo.dat
+!/examples/zpektr/grid/zpk-*.dat
